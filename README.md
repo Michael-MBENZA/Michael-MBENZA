@@ -1,4 +1,4 @@
-# Bonjour, je suis Michael MBENZA 👋
+# Bonjour, je suis Michael MBENZA 
 
 **Développeur IA et ingénieur en génie informatique**, basé à Kinshasa (RDC).
 Je conçois des applications web qui utilisent l'intelligence artificielle, de la collecte des données jusqu'à la mise en ligne. Je viens aussi du terrain : support informatique, réseaux et assistance aux utilisateurs.
