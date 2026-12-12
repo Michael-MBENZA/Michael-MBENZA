@@ -30,3 +30,8 @@ Une plateforme qui aide les candidats à trouver les bonnes offres et à prépar
 - **Technicien informatique**, CENI, 2023-2024
 
 **Langues :** français, lingala
+
+
+## Me contacter
+
+[LinkedIn](https://www.linkedin.com/in/michael-mbenza/) · [CVBoost en ligne](https://cvboostmichael.online)
